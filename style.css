@@ -1,0 +1,191 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segou UI', Tahoma, Geneva, Verdana, Sans-serif;
+}
+body{
+    background-color:aliceblue;
+    color: #333;
+    line-height: 1.6;
+}
+h1{ font-size: 4rem; text-align: center; font-family: sans-serif;}
+h2{ font-size:2.2rem;}
+h3{font-size: 1.5rem;}
+h1, h2, h3{
+    color: #2c3e50;
+}
+h1{
+    color: white;
+    text-shadow: 2px 5px rgba(0,0,0,0.1);
+}
+header{
+    background: url('https://images.unsplash.com/photo-1572252009286-268acec5ca0a?auto=format&fit=crop&w=1500&q=80') center/cover;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    margin-bottom: 40px;
+}
+header h1{
+    color: white;
+    font-size: 1000;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.distinations-grid{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 60px;
+}
+.card{
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 250px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.9s ease;
+    display: flex;
+    flex-direction: column;
+    border-bottom: 8px solid  rgb(41, 128, 182);
+    
+}
+.card:hover{
+    transform: translateY(-5px);
+}
+.card img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+.card-content{
+    padding: 15px;
+    text-align: center;
+
+}
+.btn{
+    display: inline-block;
+    background: #e67e22;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 15px;
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 14px;
+    align-items: center;
+    text-align: center;
+    
+}
+.btn:hover{
+    background: #000000
+}
+.contact-section{
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(7, 0, 0, 0);
+    border-top: 10px solid rgb(41, 128, 182);
+    text-align: center;
+    margin-bottom: 60px;
+}
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: 20px auto 0;
+}
+.contact-form input, .contact-form textarea{
+    padding: 12px;
+    border: 1px solid #857c7c;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.contact-form button{
+    background: #2980b9;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.contact-form button:hover{
+    background: #494ba5
+}
+.whatsapp-btn{
+    display: inline-block;
+    background-color: #25d366;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 16px;
+    transition: background 0.3s ease;
+}
+.whatsapp-btn:hover{
+    background-color: #128c7e
+}
+.dest-header{
+    text-align: center;
+    padding: 40px 20px;
+    background: #2c3e50;
+    color: white;
+}
+.dest-content{
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    margin-top: -20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1)
+}
+.price-tag{
+    font-size: 24px;
+    color: #27ae60;
+    font-weight: bold;
+    margin: 20px 0;
+}
+ul.features{
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+reviews-container{
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #eee;
+}
+.review-card{
+    background: #fdfdfd;
+    border-left: 4px solid #f1c40f;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+.review-card:hover{
+    transform: translateY(-5px);
+}
+.reviewer-name{
+    font-weight: bold;
+    color: 2c3e50;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+.stars{
+    color: #f1c40f;
+    margin-bottom: 5px;
+}
+
+
+
